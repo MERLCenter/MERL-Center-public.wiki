@@ -17,11 +17,11 @@
 * Date Published: 2022-01-13
 ### How to make open source projects contributor friendly, Contributor engagement (Part 2 of 2)
 * Website Page: https://merlcenter.org/caseStudies/make-open-source-projects-contributor-friendly-part2/
-* Code: https://github.com/MERLTech/MERL-Center-public/blob/main/_caseStudies/2021-08-03-make-open-source-projects-contributor-friendly-part1.md
+* Code: https://github.com/MERLTech/MERL-Center-public/blob/main/_caseStudies/2021-08-03-make-open-source-projects-contributor-friendly-part2.md
 * Date Published: 2021-08-03
 ### How to make open source projects contributor friendly, Initial setup (Part 1 of 2)
 * Website Page: https://merlcenter.org/caseStudies/make-open-source-projects-contributor-friendly-part1/
-* Code: https://github.com/MERLTech/MERL-Center-public/blob/main/_caseStudies/2021-08-03-make-open-source-projects-contributor-friendly-part2.md
+* Code: https://github.com/MERLTech/MERL-Center-public/blob/main/_caseStudies/2021-08-03-make-open-source-projects-contributor-friendly-part1.md
 * Date Published: 2021-08-03
 ### Building an Open Source Data Management System for Monitoring and Evaluation based on Data Standards
 * Website Page: https://merlcenter.org/caseStudies/building-an-open-source-data-management-system/
