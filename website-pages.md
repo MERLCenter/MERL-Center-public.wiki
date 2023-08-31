@@ -10,9 +10,10 @@
 
 
 ### Homepage
-- All articles appear on the homepage. See [Website Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles)
+All articles appear on the homepage. See [Website Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles)
 
 ### About
+
 * THE SCOPE OF THE MERL CENTER
 * ABOUT MERL CENTER MEMBERS
 * HOW TO JOIN
@@ -21,6 +22,13 @@
   * [stipend details](https://merlcenter.org/stipend/)
 
 ### Case Study
+Lists all case study articles.
 - [Case Study Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles#articles-case-studies)
+
+### Guides
+Lists all guide articles.
 - [Guides Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles#articles-guides)
+
+### View the Repository
+Links to the website repository.
 
