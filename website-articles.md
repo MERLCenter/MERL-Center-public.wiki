@@ -1,7 +1,4 @@
-# Pages
-
-
-
+# Articles that appear on the website
 ## Articles: Case Studies
 ### Open Source Software (OSS) Usage in East Africa
 * Website Page: https://merlcenter.org/caseStudies/oss-usage-east-africa/
