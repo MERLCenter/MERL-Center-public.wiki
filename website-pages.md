@@ -7,6 +7,9 @@
   - Guides
   - View the Repository
 
+***
+
+## Pages
 ### Homepage
 All articles appear on homepage. See [Website Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles) for a list and links
 
