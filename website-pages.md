@@ -15,7 +15,7 @@ Contains relevant details about the MERL Center's scope, members, history and ho
 * THE SCOPE OF THE MERL CENTER
 * ABOUT MERL CENTER MEMBERS
 * HOW TO JOIN
-  * [join form](https://forms.gle/ULFWYt6y4fkw2FH28). 
+  * [join form](https://forms.gle/ULFWYt6y4fkw2FH28)
 * BRIEF HISTORY OF THE MERL CENTER
   * [stipend details](https://merlcenter.org/stipend/)
 
