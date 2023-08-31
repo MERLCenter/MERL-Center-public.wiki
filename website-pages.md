@@ -36,3 +36,24 @@
 * Code: https://github.com/MERLTech/MERL-Center-public/blob/main/_caseStudies/2020-05-10-united-nations-lgbtqi-staff-platform.md
 * Date Published: 2020-05-10
 
+## Articles: Guides
+### The Pros and Cons of Open Data
+* Website Page: https://merlcenter.org/guides/pros-and-cons-of-open-data/
+* Code: https://github.com/MERLTech/MERL-Center-public/blob/main/_guides/2021-09-30-pros-and-cons-of-open-data.md
+* Date Published: 2021-09-30
+### Leveraging Open Source Software to Build a Data Mature Ecosystem in the Social Sector: An Introduction
+* Website Page: https://merlcenter.org/guides/data-maturity-open-source/
+* Code: https://github.com/MERLTech/MERL-Center-public/blob/main/_guides/2021-09-30-data-maturity-open-source.md
+* Date Published: 2021-09-30
+### A Guide to Evaluating Open Source versus Proprietary Software for Data Workflows in the Social Sector
+* Website Page: https://merlcenter.org/guides/evaluating-open-source-vs-proprietary-software/
+* Code: https://github.com/MERLTech/MERL-Center-public/blob/main/_guides/2021-05-26-evaluating-open-source-vs-proprietary-software.md
+* Date Published: 2021-05-26
+### Dispelling myths and qualifying assumptions about open source for MERL practitioners
+* Website Page: https://merlcenter.org/guides/Dispelling-myths-qualifying-assumptions/
+* Code: https://github.com/MERLTech/MERL-Center-public/blob/main/_guides/2021-04-23-Dispelling-myths-qualifying-assumptions.md
+* Date Published: 2021-04-23
+### Open Source for MERL Workflows
+* Website Page: https://merlcenter.org/guides/open-source-merl-workflows/
+* Code: https://github.com/MERLTech/MERL-Center-public/blob/main/_guides/2020-12-08-open-source-merl-workflows.md
+* Date Published: 2020-12-08
