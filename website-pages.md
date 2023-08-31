@@ -30,6 +30,6 @@ Lists all guide articles. See [Website Articles, Guides Articles](https://github
 ### View the Repository
 Links to the website repository.  https://github.com/MERLTech/MERL-Center-public
 
-#### Pages that exist but not linked
+### Pages that exist but not linked
 - [Conference List](https://merlcenter.org/conferencelist/)
 - [Presentations](https://merlcenter.org/presentations/)
