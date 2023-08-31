@@ -31,5 +31,5 @@ Lists all guide articles. See [Website Articles, Guides Articles](https://github
 Links to the website repository.  https://github.com/MERLTech/MERL-Center-public
 
 ### Pages that exist but not linked
-- [Conference List](https://merlcenter.org/conferencelist/)
-- [Presentations](https://merlcenter.org/presentations/)
+- [Conference List](https://merlcenter.org/conferencelist/) Should be linked on the about page
+- [Presentations](https://merlcenter.org/presentations/) Should be linked on the Main Navigation
