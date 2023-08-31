@@ -7,7 +7,6 @@
   - Guides
   - View the Repository
 
-***
 
 ## Pages
 ### Homepage
