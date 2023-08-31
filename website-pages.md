@@ -17,7 +17,9 @@ Contains relevant details about the MERL Center's scope, members, history and ho
 * HOW TO JOIN
   * [join form](https://forms.gle/ULFWYt6y4fkw2FH28)
 * BRIEF HISTORY OF THE MERL CENTER
+  * [Mozfest 2022 - MERL Center presentation](https://merlcenter.org/presentations/#merl-center-presentation-2022)
   * [stipend details](https://merlcenter.org/stipend/)
+  * [SAMEA 2022 - HCD approaches to M&E Capacity Development](https://merlcenter.org/presentations/#SAMEA-2022-MERL-Center-presentation)
 
 ### Case Study
 Lists all case study articles.
