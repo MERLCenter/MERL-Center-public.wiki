@@ -12,27 +12,32 @@
 
 ## Pages
 ### Homepage
-All articles appear on homepage. See [Website Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles) for a list and links
+- URL: 
+- Content: All articles appear on homepage. See [Website Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles) for a list and links
 
 ### About
-Contains relevant details about the MERL Center's scope, members, history and how to join.
-* THE SCOPE OF THE MERL CENTER
-* ABOUT MERL CENTER MEMBERS
-* HOW TO JOIN
-  * [join form](https://forms.gle/ULFWYt6y4fkw2FH28)
-* BRIEF HISTORY OF THE MERL CENTER
-  * [Mozfest 2022 - MERL Center presentation](https://merlcenter.org/presentations/#merl-center-presentation-2022)
-  * [stipend details](https://merlcenter.org/stipend/)
-  * [SAMEA 2022 - HCD approaches to M&E Capacity Development](https://merlcenter.org/presentations/#SAMEA-2022-MERL-Center-presentation)
+- URL:
+- Content: Contains relevant details about the MERL Center's scope, members, history and how to join.
+  * THE SCOPE OF THE MERL CENTER
+  * ABOUT MERL CENTER MEMBERS
+  * HOW TO JOIN
+    * [join form](https://forms.gle/ULFWYt6y4fkw2FH28)
+  * BRIEF HISTORY OF THE MERL CENTER
+    * [Mozfest 2022 - MERL Center presentation](https://merlcenter.org/presentations/#merl-center-presentation-2022)
+    * [stipend details](https://merlcenter.org/stipend/)
+    * [SAMEA 2022 - HCD approaches to M&E Capacity Development](https://merlcenter.org/presentations/#SAMEA-2022-MERL-Center-presentation)
 
 ### Case Studies
-Lists all case study articles.  See [Website Articles, Case Study Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles#articles-case-studies) for a list of articles and their links
+- URL: 
+- Content: Lists all case study articles.  See [Website Articles, Case Study Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles#articles-case-studies) for a list of articles and their links
 
 ### Guides
-Lists all guide articles. See [Website Articles, Guides Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles#articles-guides) for a list of articles and their links
+- URL:
+- Content: Lists all guide articles. See [Website Articles, Guides Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles#articles-guides) for a list of articles and their links
 
 ### View the Repository
-Links to the website repository.  https://github.com/MERLTech/MERL-Center-public
+- URL: 
+- Content: Links to the website repository.  https://github.com/MERLTech/MERL-Center-public
 
 ### Pages that exist but not linked
 - [Conference List](https://merlcenter.org/conferencelist/) Should be linked on the about page
