@@ -7,13 +7,11 @@
   - Guides
   - View the Repository
 
-
-
 ### Homepage
-All articles appear on the homepage. See [Website Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles)
-
+Lists all articles. See [Website Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles)
+(All articles appear on the homepage.)
 ### About
-
+Contains relevant details about the MERL Center's scope, members, history and how to join.
 * THE SCOPE OF THE MERL CENTER
 * ABOUT MERL CENTER MEMBERS
 * HOW TO JOIN
