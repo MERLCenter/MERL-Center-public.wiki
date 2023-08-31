@@ -21,16 +21,14 @@ Contains relevant details about the MERL Center's scope, members, history and ho
   * [stipend details](https://merlcenter.org/stipend/)
   * [SAMEA 2022 - HCD approaches to M&E Capacity Development](https://merlcenter.org/presentations/#SAMEA-2022-MERL-Center-presentation)
 
-### Case Study
-Lists all case study articles.
-- [Case Study Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles#articles-case-studies)
+### Case Studies
+Lists all case study articles.  See [Website Articles, Case Study Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles#articles-case-studies) for a list of articles and their links
 
 ### Guides
-Lists all guide articles.
-- [Guides Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles#articles-guides)
+Lists all guide articles. See [Website Articles, Guides Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles#articles-guides) for a list of articles and their links
 
 ### View the Repository
-Links to the website repository.
+Links to the website repository.  https://github.com/MERLTech/MERL-Center-public
 
 #### Pages that exist but not linked
 - [Conference List](https://merlcenter.org/conferencelist/)
