@@ -32,3 +32,6 @@ Lists all guide articles.
 ### View the Repository
 Links to the website repository.
 
+#### Pages that exist but not linked
+- [Conference List](https://merlcenter.org/conferencelist/)
+- [Presentations](https://merlcenter.org/presentations/)
