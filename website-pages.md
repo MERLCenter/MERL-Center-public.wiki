@@ -3,8 +3,10 @@
 ## Sitemap
 - Homepage
   - About
+    - Conference List (not yet linked to about, but will be)
   - Case Studies
   - Guides
+  - Presentations (not yet linked on the main navigation but will be)
   - View the Repository
 
 
