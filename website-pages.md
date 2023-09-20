@@ -13,7 +13,7 @@
 ## Pages
 ### Homepage
 - URL: 
-- Content: All articles appear on homepage. See [Website Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles) for a list and links
+- Content: All articles appear on homepage. See [Website Articles](https://github.com/MERLCenter/MERL-Center-public/wiki/website-articles) for a list and links
 
 ### About
 - URL:
@@ -29,15 +29,15 @@
 
 ### Case Studies
 - URL: 
-- Content: Lists all case study articles.  See [Website Articles, Case Study Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles#articles-case-studies) for a list of articles and their links
+- Content: Lists all case study articles.  See [Website Articles, Case Study Articles](https://github.com/MERLCenter/MERL-Center-public/wiki/website-articles#articles-case-studies) for a list of articles and their links
 
 ### Guides
 - URL:
-- Content: Lists all guide articles. See [Website Articles, Guides Articles](https://github.com/MERLTech/MERL-Center-public/wiki/website-articles#articles-guides) for a list of articles and their links
+- Content: Lists all guide articles. See [Website Articles, Guides Articles](https://github.com/MERLCenter/MERL-Center-public/wiki/website-articles#articles-guides) for a list of articles and their links
 
 ### View the Repository
 - URL: 
-- Content: Links to the website repository.  https://github.com/MERLTech/MERL-Center-public
+- Content: Links to the website repository.  https://github.com/MERLCenter/MERL-Center-public
 
 ## Pages that exist but not linked
 - [Conference List](https://merlcenter.org/conferencelist/) Should be linked on the about page
